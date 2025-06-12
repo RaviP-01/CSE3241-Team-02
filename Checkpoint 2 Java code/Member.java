@@ -1,4 +1,3 @@
-// Member.java
 // This class represents a member of the library with basic details.
 public class Member {
 

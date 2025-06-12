@@ -1,4 +1,3 @@
-// Book.java
 // This class represents a book in the library with basic details.
 public class Book {
     public String bookId;

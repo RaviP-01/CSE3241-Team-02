@@ -1,6 +1,4 @@
 import java.util.*;
-
-// LibrarySystem.java
 // This class represents a member of the library with basic details.
 // It provides methods to manage members, books, and loan orders in a library system.
 // It includes functionalities to add, view, edit, and delete members and books,
@@ -14,8 +12,8 @@ public class LibrarySystem {
     /*
      * The main method serves as the entry point of the program.
      * It displays the main menu and allows the user to choose between managing members,
-     * managing books, processing orders, or exiting the system.
-     * It continues to prompt until the user chooses to exit.3
+     * managing books, processing orders, see reports and analytics or exiting the system.
+     * It continues to prompt until the user chooses to exit.
      */
     public static void main(String[] args) {
         while (true){

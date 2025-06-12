@@ -1,4 +1,3 @@
-// LoanOrder.java
 // This class represents a loan order in the library system, including details about the order, member, and book.
 public class LoanOrder {
     
