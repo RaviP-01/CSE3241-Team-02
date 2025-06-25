@@ -5,9 +5,9 @@ PRAGMA foreign_keys = ON;
 
 
 CREATE TABLE Branch (
-    Branch_ID TEXT PRIMARY KEY,
-    Name TEXT,
-    Address TEXT,
+    Branch_ID TEXT PRIMARY KEY NOT NULL,
+    Name TEXT NOT NULL,
+    Address TEXT NOT NULL,
     Contact TEXT,
     Manager_name TEXT,
     Book_Capacity INTEGER,
@@ -17,14 +17,14 @@ CREATE TABLE Branch (
 );
 
 CREATE TABLE Member (
-    Member_ID TEXT PRIMARY KEY,
-    First_Name TEXT,
+    Member_ID TEXT PRIMARY KEY NOT NULL,
+    First_Name TEXT NOT NULL,
     Middle_Name TEXT,
-    Last_Name TEXT,
+    Last_Name TEXT NOT NULL,
     Address TEXT,
     Phone TEXT,
     Email TEXT,
-    Registration_Date TEXT,
+    Registration_Date TEXT NOT NULL,
     Member_Status TEXT,
     Credit_Score INTEGER,
     Current_Borrow_Count INTEGER,
@@ -32,31 +32,31 @@ CREATE TABLE Member (
 );
 
 CREATE TABLE BookMeta (
-    ISBN TEXT PRIMARY KEY,
-    Title TEXT,
-    Author TEXT,
+    ISBN TEXT PRIMARY KEY NOT NULL,
+    Title TEXT NOT NULL,
+    Author TEXT NOT NULL,
     Publisher TEXT,
     Publication_Year INTEGER,
     Category TEXT
 );
 
 CREATE TABLE BookCopy (
-    Book_ID TEXT PRIMARY KEY,
-    ISBN TEXT,
+    Book_ID TEXT PRIMARY KEY NOT NULL,
+    ISBN TEXT NOT NULL,
     Weight REAL,
     Dimensions TEXT,
     Book_Status TEXT,
     Last_Circulation_Date TEXT,
-    Branch_ID TEXT,
+    Branch_ID TEXT NOT NULL,
     FOREIGN KEY (ISBN) REFERENCES BookMeta(ISBN),
     FOREIGN KEY (Branch_ID) REFERENCES Branch(Branch_ID)
 );
 
 
 CREATE TABLE DroneSerial (
-    Serial_Number VARCHAR(10) PRIMARY KEY,
-    Manufacturer VARCHAR(100),
-    Model VARCHAR(50),
+    Serial_Number VARCHAR(10) PRIMARY KEY NOT NULL,
+    Manufacturer VARCHAR(100) NOT NULL,
+    Model VARCHAR(50) NOT NULL,
     Max_Payload DECIMAL(5,2),
     Max_Range DECIMAL(5,2),
     Speed DECIMAL(5,2),
@@ -64,17 +64,17 @@ CREATE TABLE DroneSerial (
 );
 
 CREATE TABLE DroneInfo (
-    Drone_ID TEXT PRIMARY KEY,
-    Model TEXT,
-    Serial_Number TEXT,
-    Manufacturer TEXT,
+    Drone_ID TEXT PRIMARY KEY NOT NULL,
+    Model TEXT NOT NULL,
+    Serial_Number TEXT NOT NULL,
+    Manufacturer TEXT NOT NULL,
     Purchase_Year INTEGER,
     Drone_Status TEXT,
     Max_Payload REAL,
     Max_Range REAL,
     Speed REAL,
     Volume REAL,
-    Branch_ID TEXT,
+    Branch_ID TEXT NOT NULL,
     Warranty_Exp TEXT,
     Flight_Hours REAL,
     Last_Maintenance TEXT,
@@ -82,11 +82,11 @@ CREATE TABLE DroneInfo (
 );
 
 CREATE TABLE Loan_Order (
-    Order_ID TEXT PRIMARY KEY,
-    Member_ID TEXT,
-    Book_ID TEXT,
-    Drone_ID TEXT,
-    Loan_Date TEXT,
+    Order_ID TEXT PRIMARY KEY NOT NULL,
+    Member_ID TEXT NOT NULL,
+    Book_ID TEXT NOT NULL,
+    Drone_ID TEXT NOT NULL,
+    Loan_Date TEXT NOT NULL,
     Due_Date TEXT,
     Return_Date TEXT,
     Return_Method TEXT,
@@ -98,11 +98,11 @@ CREATE TABLE Loan_Order (
 );
 
 CREATE TABLE Delivery (
-    Delivery_ID TEXT PRIMARY KEY,
-    Order_ID TEXT,
+    Delivery_ID TEXT PRIMARY KEY NOT NULL,
+    Order_ID TEXT NOT NULL,
     Scheduled_Window TEXT,
     Delivery_Coordinate TEXT,
-    Operator_ID TEXT,
+    Operator_ID TEXT NOT NULL,
     Est_Delivery TEXT,
     Actual_Delivery TEXT,
     Distance_Miles REAL,
@@ -113,15 +113,15 @@ CREATE TABLE Delivery (
 
 
 CREATE TABLE Feedback (
-    Feedback_ID TEXT PRIMARY KEY,
-    Member_ID TEXT,
-    Rating INTEGER,
+    Feedback_ID TEXT PRIMARY KEY NOT NULL,
+    Member_ID TEXT NOT NULL,
+    Rating INTEGER NOT NULL,
     Review TEXT,
     Date TEXT,
     Service_Rating TEXT,
     Complaint TEXT,
-    Book_ID TEXT,
-    Order_ID TEXT,
+    Book_ID TEXT NOT NULL,
+    Order_ID TEXT NOT NULL,
     FOREIGN KEY (Member_ID) REFERENCES Member(Member_ID),
     FOREIGN KEY (Book_ID) REFERENCES BookCopy(Book_ID),
     FOREIGN KEY (Order_ID) REFERENCES Loan_Order(Order_ID)
@@ -129,9 +129,9 @@ CREATE TABLE Feedback (
 
 
 CREATE TABLE Maintenance_Record (
-    Maintenance_ID TEXT PRIMARY KEY,
-    Drone_ID TEXT,
-    Maintenance_Date TEXT,
+    Maintenance_ID TEXT PRIMARY KEY NOT NULL,
+    Drone_ID TEXT NOT NULL,
+    Maintenance_Date TEXT NOT NULL,
     Issue_Reported TEXT,
     Resolution_Note TEXT,
     Technician_Name TEXT,
@@ -140,11 +140,11 @@ CREATE TABLE Maintenance_Record (
 );
 
 CREATE TABLE Employee (
-    Employee_ID TEXT PRIMARY KEY,
-    Ename TEXT,
-    Role TEXT,
+    Employee_ID TEXT PRIMARY KEY NOT NULL,
+    Ename TEXT NOT NULL,
+    Role TEXT NOT NULL,
     Shift TEXT,
-    Branch_ID TEXT,
+    Branch_ID TEXT NOT NULL,
     Contact_Number TEXT,
     FOREIGN KEY (Branch_ID) REFERENCES Branch(Branch_ID)
 );
