@@ -1,0 +1,11 @@
+.import ./data/Branch.csv Branch
+.import ./data/Member.csv Member
+.import ./data/BookMeta.csv BookMeta
+.import ./data/BookCopy.csv BookCopy
+.import ./data/DroneSerial.csv DroneSerial
+.import ./data/DroneInfo.csv DroneInfo
+.import ./data/Loan_Order.csv Loan_Order
+.import ./data/Delivery.csv Delivery
+.import ./data/Feedback.csv Feedback
+.import ./data/Maintenance_Record.csv Maintenance_Record
+.import ./data/Employee.csv Employee
