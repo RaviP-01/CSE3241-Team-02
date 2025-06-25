@@ -1,0 +1,20 @@
+M001,D001,1/1/2024,Sensor calibration,Cooling system checked,Jessica Gomez,17.2
+M002,D002,1/16/2024,GPS signal lost,Firmware updated,Sophia Turner,19.8
+M003,D003,1/31/2024,Propeller damage,Camera reset,Ava Brown,24.7
+M004,D004,2/15/2024,Overheating,Propeller replaced,Ava Brown,21.7
+M005,D005,3/1/2024,Battery failure,Manual override successful,Rebecca Lee,21.9
+M006,D006,3/16/2024,Connection issues,Motor repaired,Michael Tran,10.7
+M007,D007,3/31/2024,Connection issues,Firmware updated,Jessica Gomez,12.4
+M008,D008,4/15/2024,Software update,Cooling system checked,Alan Smith,21.2
+M009,D009,4/30/2024,Battery failure,Reconnected to server,Ava Brown,5.7
+M010,D010,5/15/2024,Stuck in return mode,Motor repaired,Ava Brown,10.2
+M011,D001,5/30/2024,Camera malfunction,Motor repaired,Liam Wilson,17.4
+M012,D002,6/14/2024,Overheating,Sensors recalibrated,Ava Brown,18.1
+M013,D003,6/29/2024,GPS signal lost,Camera reset,Maria Nguyen,17.7
+M014,D004,7/14/2024,Software update,Propeller replaced,Jessica Gomez,3.6
+M015,D005,7/29/2024,Connection issues,Camera reset,Chris Johnson,16.6
+M016,D006,8/13/2024,Sensor calibration,Firmware updated,Sophia Turner,14.3
+M017,D007,8/28/2024,Motor malfunction,Signal booster installed,Maria Nguyen,7.6
+M018,D008,9/12/2024,Motor malfunction,Camera reset,Jessica Gomez,12.6
+M019,D009,9/27/2024,Overheating,Manual override successful,Rebecca Lee,8.2
+M020,D010,10/12/2024,Camera malfunction,Sensors recalibrated,Jessica Gomez,23.3

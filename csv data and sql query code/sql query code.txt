@@ -1,0 +1,152 @@
+PRAGMA foreign_keys = OFF;
+
+PRAGMA foreign_keys = ON;
+
+
+
+CREATE TABLE Branch (
+    Branch_ID TEXT PRIMARY KEY,
+    Name TEXT,
+    Address TEXT,
+    Contact TEXT,
+    Manager_name TEXT,
+    Book_Capacity INTEGER,
+    Drone_Capacity INTEGER,
+    Hours TEXT,
+    Service_Radius INTEGER
+);
+
+CREATE TABLE Member (
+    Member_ID TEXT PRIMARY KEY,
+    First_Name TEXT,
+    Middle_Name TEXT,
+    Last_Name TEXT,
+    Address TEXT,
+    Phone TEXT,
+    Email TEXT,
+    Registration_Date TEXT,
+    Member_Status TEXT,
+    Credit_Score INTEGER,
+    Current_Borrow_Count INTEGER,
+    Address_Coordinates TEXT
+);
+
+CREATE TABLE BookMeta (
+    ISBN TEXT PRIMARY KEY,
+    Title TEXT,
+    Author TEXT,
+    Publisher TEXT,
+    Publication_Year INTEGER,
+    Category TEXT
+);
+
+CREATE TABLE BookCopy (
+    Book_ID TEXT PRIMARY KEY,
+    ISBN TEXT,
+    Weight REAL,
+    Dimensions TEXT,
+    Book_Status TEXT,
+    Last_Circulation_Date TEXT,
+    Branch_ID TEXT,
+    FOREIGN KEY (ISBN) REFERENCES BookMeta(ISBN),
+    FOREIGN KEY (Branch_ID) REFERENCES Branch(Branch_ID)
+);
+
+
+CREATE TABLE DroneSerial (
+    Serial_Number VARCHAR(10) PRIMARY KEY,
+    Manufacturer VARCHAR(100),
+    Model VARCHAR(50),
+    Max_Payload DECIMAL(5,2),
+    Max_Range DECIMAL(5,2),
+    Speed DECIMAL(5,2),
+    Warranty_Exp DATE
+);
+
+CREATE TABLE DroneInfo (
+    Drone_ID TEXT PRIMARY KEY,
+    Model TEXT,
+    Serial_Number TEXT,
+    Manufacturer TEXT,
+    Purchase_Year INTEGER,
+    Drone_Status TEXT,
+    Max_Payload REAL,
+    Max_Range REAL,
+    Speed REAL,
+    Volume REAL,
+    Branch_ID TEXT,
+    Warranty_Exp TEXT,
+    Flight_Hours REAL,
+    Last_Maintenance TEXT,
+    FOREIGN KEY (Branch_ID) REFERENCES Branch(Branch_ID)
+);
+
+CREATE TABLE Loan_Order (
+    Order_ID TEXT PRIMARY KEY,
+    Member_ID TEXT,
+    Book_ID TEXT,
+    Drone_ID TEXT,
+    Loan_Date TEXT,
+    Due_Date TEXT,
+    Return_Date TEXT,
+    Return_Method TEXT,
+    Overdue_Day INTEGER,
+    Late_Fee REAL,
+    FOREIGN KEY (Member_ID) REFERENCES Member(Member_ID),
+    FOREIGN KEY (Book_ID) REFERENCES BookCopy(Book_ID),
+    FOREIGN KEY (Drone_ID) REFERENCES DroneInfo(Drone_ID)
+);
+
+CREATE TABLE Delivery (
+    Delivery_ID TEXT PRIMARY KEY,
+    Order_ID TEXT,
+    Scheduled_Window TEXT,
+    Delivery_Coordinate TEXT,
+    Operator_ID TEXT,
+    Est_Delivery TEXT,
+    Actual_Delivery TEXT,
+    Distance_Miles REAL,
+    Route_Log TEXT,
+    FOREIGN KEY (Order_ID) REFERENCES Loan_Order(Order_ID),
+    FOREIGN KEY (Operator_ID) REFERENCES Employee(Employee_ID)
+);
+
+
+CREATE TABLE Feedback (
+    Feedback_ID TEXT PRIMARY KEY,
+    Member_ID TEXT,
+    Rating INTEGER,
+    Review TEXT,
+    Date TEXT,
+    Service_Rating TEXT,
+    Complaint TEXT,
+    Book_ID TEXT,
+    Order_ID TEXT,
+    FOREIGN KEY (Member_ID) REFERENCES Member(Member_ID),
+    FOREIGN KEY (Book_ID) REFERENCES BookCopy(Book_ID),
+    FOREIGN KEY (Order_ID) REFERENCES Loan_Order(Order_ID)
+);
+
+
+CREATE TABLE Maintenance_Record (
+    Maintenance_ID TEXT PRIMARY KEY,
+    Drone_ID TEXT,
+    Maintenance_Date TEXT,
+    Issue_Reported TEXT,
+    Resolution_Note TEXT,
+    Technician_Name TEXT,
+    Flight_Hour_since_Last REAL,
+    FOREIGN KEY (Drone_ID) REFERENCES DroneInfo(Drone_ID)
+);
+
+CREATE TABLE Employee (
+    Employee_ID TEXT PRIMARY KEY,
+    Ename TEXT,
+    Role TEXT,
+    Shift TEXT,
+    Branch_ID TEXT,
+    Contact_Number TEXT,
+    FOREIGN KEY (Branch_ID) REFERENCES Branch(Branch_ID)
+);
+
+
