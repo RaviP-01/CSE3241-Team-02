@@ -1,0 +1,20 @@
+SELECT Member.Member_ID, Member.First_Name, Member.Last_Name, Branch.Branch_Name, Branch.Contact_Number
+FROM Member
+JOIN Loan_Order ON Member.Member_ID = Loan_Order.Member_ID
+JOIN BookCopy ON Loan_Order.Book_ID = BookCopy.Book_ID
+JOIN Branch ON BookCopy.Branch_ID = Branch.Branch_ID
+WHERE Loan_Order.Return_Date IS NULL;
+
+SELECT AVG(Maintenance_Count) AS Avg_Maintenance
+FROM (
+    SELECT Drone_ID, COUNT(*) AS Maintenance_Count
+    FROM Maintenance
+    JOIN DroneInfo ON Maintenance.Drone_ID = DroneInfo.Drone_ID
+    WHERE DroneInfo.Model = 'DJI NOE'
+    GROUP BY Drone_ID
+);
+
+SELECT Employee.Employee_ID, Employee.Ename,Employee.Contact_Number
+FROM Employee
+WHERE Employee.Role = 'Technician'
+AND Employee.Shift = 'Morning';
