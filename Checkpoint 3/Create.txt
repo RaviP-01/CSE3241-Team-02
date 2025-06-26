@@ -145,3 +145,4 @@ CREATE TABLE Employee (
     Contact_Number TEXT,
     FOREIGN KEY (Branch_ID) REFERENCES Branch(Branch_ID)
 );
+

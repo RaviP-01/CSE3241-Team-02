@@ -1,21 +1,20 @@
-Member_ID,First_Name,Middle_Name,Last_Name,Address,Phone,Email,Registration_Date,Member_Status,Credit_Score,Current_Borrow_Count,Address_Coordinates
-M0001,Daniel,Q,Anderson,"101 Maple Ave, Dayton, OH",420-795-7871,daniel.anderson@gmail.com,5/15/2024,Inactive,769,10,"40.099252, -82.916612"
-M0002,Olivia,T,Johnson,"456 Elm St, Cleveland, OH",698-701-6493,olivia.johnson@gmail.com,4/1/2021,Inactive,629,3,"39.974412, -83.065904"
-M0003,Daniel,Z,Smith,"789 Oak St, Cincinnati, OH",914-324-1741,daniel.smith@gmail.com,11/18/2024,Active,606,1,"40.027, -82.978732"
-M0004,Isabella,C,Johnson,"303 Cedar Blvd, Akron, OH",318-137-1354,isabella.johnson@osu.edu,3/23/2021,Active,722,3,"40.045431, -83.087783"
-M0005,John,T,Anderson,"456 Elm St, Cleveland, OH",466-171-4618,john.anderson@yahoo.com,11/10/2020,Inactive,711,2,"39.912208, -83.006574"
-M0006,Isabella,G,Johnson,"202 Pine Rd, Toledo, OH",567-849-8704,isabella.johnson@gmail.com,3/23/2024,Active,847,0,"40.05773, -83.068358"
-M0007,Michael,D,Miller,"707 Spruce Ct, Hilliard, OH",652-781-3864,michael.miller@osu.edu,8/22/2020,Inactive,830,9,"40.074961, -82.916498"
-M0008,Olivia,E,Davis,"606 Chestnut Ln, Newark, OH",907-112-8503,olivia.davis@osu.edu,6/24/2020,Active,739,4,"39.926968, -82.947567"
-M0009,Ava,V,Miller,"303 Cedar Blvd, Akron, OH",804-748-3168,ava.miller@hotmail.com,7/24/2022,Inactive,812,10,"39.916145, -82.981085"
-M0010,Olivia,H,Williams,"505 Walnut St, Dublin, OH",587-827-7789,olivia.williams@yahoo.com,7/28/2020,Inactive,797,10,"40.041801, -83.066865"
-M0011,Emma,O,Jones,"606 Chestnut Ln, Newark, OH",698-674-1001,emma.jones@gmail.com,8/11/2020,Inactive,814,7,"39.909971, -82.935456"
-M0012,Daniel,X,Brown,"789 Oak St, Cincinnati, OH",215-511-7840,daniel.brown@yahoo.com,1/7/2022,Active,783,0,"40.096049, -82.964848"
-M0013,Isabella,D,Johnson,"707 Spruce Ct, Hilliard, OH",864-303-5954,isabella.johnson@yahoo.com,12/6/2022,Active,721,6,"40.025528, -83.095631"
-M0014,Ava,E,Johnson,"606 Chestnut Ln, Newark, OH",866-760-6686,ava.johnson@gmail.com,3/9/2020,Active,610,0,"39.941147, -83.048066"
-M0015,Olivia,X,Miller,"707 Spruce Ct, Hilliard, OH",871-606-8514,olivia.miller@yahoo.com,6/28/2023,Active,653,6,"40.017425, -83.098221"
-M0016,Michael,K,Jones,"303 Cedar Blvd, Akron, OH",935-195-6541,michael.jones@osu.edu,1/2/2024,Inactive,641,2,"40.096383, -83.042094"
-M0017,Daniel,J,Anderson,"456 Elm St, Cleveland, OH",689-848-4927,daniel.anderson@osu.edu,5/6/2020,Active,677,6,"40.067112, -83.040155"
-M0018,Emma,P,Johnson,"303 Cedar Blvd, Akron, OH",551-227-8849,emma.johnson@hotmail.com,12/16/2020,Inactive,609,4,"39.967016, -82.962578"
-M0019,Michael,Z,Williams,"456 Elm St, Cleveland, OH",267-927-2387,michael.williams@yahoo.com,12/8/2021,Active,698,0,"39.919615, -82.988705"
-M0020,David,Z,Wilson,"707 Spruce Ct, Hilliard, OH",931-795-4559,david.wilson@gmail.com,2/12/2023,Active,666,9,"40.05542, -83.013756"
+M0001,Daniel,Q,Anderson,"101 Maple Ave, Dayton, OH",420-795-7871,daniel.anderson@gmail.com,5/15/2024,Inactive,769,10
+M0002,Olivia,T,Johnson,"456 Elm St, Cleveland, OH",698-701-6493,olivia.johnson@gmail.com,4/1/2021,Inactive,629,3
+M0003,Daniel,Z,Smith,"789 Oak St, Cincinnati, OH",914-324-1741,daniel.smith@gmail.com,11/18/2024,Active,606,1
+M0004,Isabella,C,Johnson,"303 Cedar Blvd, Akron, OH",318-137-1354,isabella.johnson@osu.edu,3/23/2021,Active,722,3
+M0005,John,T,Anderson,"456 Elm St, Cleveland, OH",466-171-4618,john.anderson@yahoo.com,11/10/2020,Inactive,711,2
+M0006,Isabella,G,Johnson,"202 Pine Rd, Toledo, OH",567-849-8704,isabella.johnson@gmail.com,3/23/2024,Active,847,0
+M0007,Michael,D,Miller,"707 Spruce Ct, Hilliard, OH",652-781-3864,michael.miller@osu.edu,8/22/2020,Inactive,830,9
+M0008,Olivia,E,Davis,"606 Chestnut Ln, Newark, OH",907-112-8503,olivia.davis@osu.edu,6/24/2020,Active,739,4
+M0009,Ava,V,Miller,"303 Cedar Blvd, Akron, OH",804-748-3168,ava.miller@hotmail.com,7/24/2022,Inactive,812,10
+M0010,Olivia,H,Williams,"505 Walnut St, Dublin, OH",587-827-7789,olivia.williams@yahoo.com,7/28/2020,Inactive,797,10
+M0011,Emma,O,Jones,"606 Chestnut Ln, Newark, OH",698-674-1001,emma.jones@gmail.com,8/11/2020,Inactive,814,7
+M0012,Daniel,X,Brown,"789 Oak St, Cincinnati, OH",215-511-7840,daniel.brown@yahoo.com,1/7/2022,Active,783,0
+M0013,Isabella,D,Johnson,"707 Spruce Ct, Hilliard, OH",864-303-5954,isabella.johnson@yahoo.com,12/6/2022,Active,721,6
+M0014,Ava,E,Johnson,"606 Chestnut Ln, Newark, OH",866-760-6686,ava.johnson@gmail.com,3/9/2020,Active,610,0
+M0015,Olivia,X,Miller,"707 Spruce Ct, Hilliard, OH",871-606-8514,olivia.miller@yahoo.com,6/28/2023,Active,653,6
+M0016,Michael,K,Jones,"303 Cedar Blvd, Akron, OH",935-195-6541,michael.jones@osu.edu,1/2/2024,Inactive,641,2
+M0017,Daniel,J,Anderson,"456 Elm St, Cleveland, OH",689-848-4927,daniel.anderson@osu.edu,5/6/2020,Active,677,6
+M0018,Emma,P,Johnson,"303 Cedar Blvd, Akron, OH",551-227-8849,emma.johnson@hotmail.com,12/16/2020,Inactive,609,4
+M0019,Michael,Z,Williams,"456 Elm St, Cleveland, OH",267-927-2387,michael.williams@yahoo.com,12/8/2021,Active,698,0
+M0020,David,Z,Wilson,"707 Spruce Ct, Hilliard, OH",931-795-4559,david.wilson@gmail.com,2/12/2023,Active,666,9

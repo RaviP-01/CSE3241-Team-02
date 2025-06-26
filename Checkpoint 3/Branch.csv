@@ -1,21 +1,20 @@
-Branch_ID,Name,Address,Contact,Manager_name,Book_Capacity,Drone_Capacity,Hours,Service_Radius
-B001,New York Public Library,"476 5th Ave, New York, NY 10018",917-275-6975,Tony Jefferson,10000,50,8 AM - 9 PM,15
-B002,Los Angeles Public Library,"630 W 5th St, Los Angeles, CA 90071",213-228-7000,Laura Kim,9500,45,9 AM - 8 PM,20
-B003,Chicago Public Library,"400 S State St, Chicago, IL 60605",312-747-4300,Carlos Ramirez,8700,35,8 AM - 7 PM,18
-B004,Seattle Public Library,"1000 4th Ave, Seattle, WA 98104",206-386-4636,Megan White,8200,40,9 AM - 8 PM,12
-B005,San Francisco Public Library,"100 Larkin St, San Francisco, CA 94102",415-557-4400,Derek Wong,9000,48,9 AM - 8 PM,14
-B006,Boston Public Library,"700 Boylston St, Boston, MA 02116",617-536-5400,Alice Johnson,8300,38,8 AM - 6 PM,10
-B007,Miami-Dade Public Library,"101 W Flagler St, Miami, FL 33130",305-375-2665,Jacob Allen,7800,36,10 AM - 6 PM,25
-B008,Philadelphia Free Library,"1901 Vine St, Philadelphia, PA 19103",215-686-5322,Susan Price,9100,47,8 AM - 7 PM,22
-B009,Denver Public Library,"10 W 14th Ave Pkwy, Denver, CO 80204",720-865-1111,Brian Sanders,8500,42,9 AM - 6 PM,17
-B010,Austin Public Library,"710 W Cesar Chavez St, Austin, TX 78701",512-974-7400,Kaitlyn Martinez,8900,44,10 AM - 6 PM,19
-B011,New York Public Library - Branch,"476 5th Ave, New York, NY 10018",917-275-6975,Tony Nguyen,10000,50,8 AM - 9 PM,15
-B012,Los Angeles Public Library - Branch,"630 W 5th St, Los Angeles, CA 90071",213-228-7000,Laura Nguyen,9500,45,9 AM - 6 PM,20
-B013,Chicago Public Library - Branch,"400 S State St, Chicago, IL 60605",312-747-4300,Carlos Smith,8700,35,8 AM - 7 PM,18
-B014,Seattle Public Library - Branch,"1000 4th Ave, Seattle, WA 98104",206-386-4636,Megan Nguyen,8200,40,9 AM - 7 PM,12
-B015,San Francisco Public Library - Branch,"100 Larkin St, San Francisco, CA 94102",415-557-4400,Derek Lee,9000,48,9 AM - 6 PM,14
-B016,Boston Public Library - Branch,"700 Boylston St, Boston, MA 02116",617-536-5400,Alice Clark,8300,38,8 AM - 6 PM,10
-B017,Miami-Dade Public Library - Branch,"101 W Flagler St, Miami, FL 33130",305-375-2665,Jacob Clark,7800,36,9 AM - 8 PM,25
-B018,Philadelphia Free Library - Branch,"1901 Vine St, Philadelphia, PA 19103",215-686-5322,Susan Lee,9100,47,8 AM - 7 PM,22
-B019,Denver Public Library - Branch,"10 W 14th Ave Pkwy, Denver, CO 80204",720-865-1111,Brian Smith,8500,42,9 AM - 6 PM,17
-B020,Austin Public Library - Branch,"710 W Cesar Chavez St, Austin, TX 78701",512-974-7400,Kaitlyn Lee,8900,44,10 AM - 6 PM,19
+B001,New York Public Library,"476 5th Ave, New York, NY 10018",James Carter,917-275-6975,Tony Jefferson,10000,50,8 AM - 9 PM,15
+B002,Los Angeles Public Library,"630 W 5th St, Los Angeles, CA 90071",Olivia Mitchell,213-228-7000,Laura Kim,9500,45,9 AM - 8 PM,20
+B003,Chicago Public Library,"400 S State St, Chicago, IL 60605",Liam Hayes,312-747-4300,Carlos Ramirez,8700,35,8 AM - 7 PM,18
+B004,Seattle Public Library,"1000 4th Ave, Seattle, WA 98104",Sophia Turner,206-386-4636,Megan White,8200,40,9 AM - 8 PM,12
+B005,San Francisco Public Library,"100 Larkin St, San Francisco, CA 94102",Noah Brooks,415-557-4400,Derek Wong,9000,48,9 AM - 8 PM,14
+B006,Boston Public Library,"700 Boylston St, Boston, MA 02116",Ava Jenkins,617-536-5400,Alice Johnson,8300,38,8 AM - 6 PM,10
+B007,Miami-Dade Public Library,"101 W Flagler St, Miami, FL 33130",Elijah Ward,305-375-2665,Jacob Allen,7800,36,10 AM - 6 PM,25
+B008,Philadelphia Free Library,"1901 Vine St, Philadelphia, PA 19103",Isabella Flores,215-686-5322,Susan Price,9100,47,8 AM - 7 PM,22
+B009,Denver Public Library,"10 W 14th Ave Pkwy, Denver, CO 80204",Lucas Reed,720-865-1111,Brian Sanders,8500,42,9 AM - 6 PM,17
+B010,Austin Public Library,"710 W Cesar Chavez St, Austin, TX 78701",Mia Cooper,512-974-7400,Kaitlyn Martinez,8900,44,10 AM - 6 PM,19
+B011,New York Public Library - Branch,"476 5th Ave, New York, NY 10018",Henry Barnes,917-275-6975,Tony Nguyen,10000,50,8 AM - 9 PM,15
+B012,Los Angeles Public Library - Branch,"630 W 5th St, Los Angeles, CA 90071",Charlotte Simmons,213-228-7000,Laura Nguyen,9500,45,9 AM - 6 PM,20
+B013,Chicago Public Library - Branch,"400 S State St, Chicago, IL 60605",Alexander Doyle,312-747-4300,Carlos Smith,8700,35,8 AM - 7 PM,18
+B014,Seattle Public Library - Branch,"1000 4th Ave, Seattle, WA 98104",Amelia Blake,206-386-4636,Megan Nguyen,8200,40,9 AM - 7 PM,12
+B015,San Francisco Public Library - Branch,"100 Larkin St, San Francisco, CA 94102",William Grant,415-557-4400,Derek Lee,9000,48,9 AM - 6 PM,14
+B016,Boston Public Library - Branch,"700 Boylston St, Boston, MA 02116",Harper Evans,617-536-5400,Alice Clark,8300,38,8 AM - 6 PM,10
+B017,Miami-Dade Public Library - Branch,"101 W Flagler St, Miami, FL 33130",Benjamin Lane,305-375-2665,Jacob Clark,7800,36,9 AM - 8 PM,25
+B018,Philadelphia Free Library - Branch,"1901 Vine St, Philadelphia, PA 19103",Evelyn Foster,215-686-5322,Susan Lee,9100,47,8 AM - 7 PM,22
+B019,Denver Public Library - Branch,"10 W 14th Ave Pkwy, Denver, CO 80204",Mason Hughes,720-865-1111,Brian Smith,8500,42,9 AM - 6 PM,17
+B020,Austin Public Library - Branch,"710 W Cesar Chavez St, Austin, TX 78701",Abigail Price,512-974-7400,Kaitlyn Lee,8900,44,10 AM - 6 PM,19
