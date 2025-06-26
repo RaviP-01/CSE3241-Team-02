@@ -1,3 +1,4 @@
+Delivery_ID,Order_ID,Scheduled_Window,Delivery_Coordinate,Operator_ID,Est_Delivery,Actual_Delivery,Distance_Miles,Route_Log
 D001,O1000,Morning,"39.989842, -83.044362",E001,6/24/2025 19:32,6/26/2025 8:10,11.62,Dispatched
 D002,O1001,Evening,"39.984523, -83.044426",E002,6/24/2025 7:42,6/26/2025 20:24,14.4,Paused and resumed
 D003,O1002,Morning,"39.918549, -83.080657",E003,6/24/2025 17:15,6/25/2025 1:48,9.45,Returned to base
