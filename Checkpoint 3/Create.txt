@@ -6,9 +6,10 @@ PRAGMA foreign_keys = ON;
 
 CREATE TABLE Branch (
     Branch_ID TEXT PRIMARY KEY NOT NULL,
-    Name TEXT NOT NULL,
+    Branch_name TEXT NOT NULL,
     Address TEXT NOT NULL,
-    Contact TEXT,
+    Contact_name TEXT,
+    Contact_number TEXT,
     Manager_name TEXT,
     Book_Capacity INTEGER,
     Drone_Capacity INTEGER,
@@ -24,11 +25,10 @@ CREATE TABLE Member (
     Address TEXT,
     Phone TEXT,
     Email TEXT,
-    Registration_Date TEXT NOT NULL,
-    Member_Status TEXT,
+    Register_Members_Date TEXT NOT NULL,
+    Status TEXT,
     Credit_Score INTEGER,
-    Current_Borrow_Count INTEGER,
-    Address_Coordinates TEXT
+    Current_Borrow_Count INTEGER
 );
 
 CREATE TABLE BookMeta (
@@ -54,7 +54,7 @@ CREATE TABLE BookCopy (
 
 
 CREATE TABLE DroneSerial (
-    Serial_Number VARCHAR(10) PRIMARY KEY NOT NULL,
+    Serial_Number TEXT PRIMARY KEY NOT NULL,
     Manufacturer VARCHAR(100) NOT NULL,
     Model VARCHAR(50) NOT NULL,
     Max_Payload DECIMAL(5,2),
@@ -65,21 +65,17 @@ CREATE TABLE DroneSerial (
 
 CREATE TABLE DroneInfo (
     Drone_ID TEXT PRIMARY KEY NOT NULL,
-    Model TEXT NOT NULL,
     Serial_Number TEXT NOT NULL,
-    Manufacturer TEXT NOT NULL,
     Purchase_Year INTEGER,
     Drone_Status TEXT,
-    Max_Payload REAL,
-    Max_Range REAL,
-    Speed REAL,
-    Volume REAL,
     Branch_ID TEXT NOT NULL,
-    Warranty_Exp TEXT,
+    Volume REAL,
     Flight_Hours REAL,
     Last_Maintenance TEXT,
+    FOREIGN KEY (Serial_Number) REFERENCES DroneSerial(Serial_Number),
     FOREIGN KEY (Branch_ID) REFERENCES Branch(Branch_ID)
 );
+
 
 CREATE TABLE Loan_Order (
     Order_ID TEXT PRIMARY KEY NOT NULL,
@@ -148,5 +144,4 @@ CREATE TABLE Employee (
     Contact_Number TEXT,
     FOREIGN KEY (Branch_ID) REFERENCES Branch(Branch_ID)
 );
-
 
