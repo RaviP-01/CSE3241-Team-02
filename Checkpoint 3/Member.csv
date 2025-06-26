@@ -1,3 +1,4 @@
+Member_ID,First_Name,Middle_Name,Last_Name,Address,Phone,Email,Registration_Date,Member_Status,Credit_Score,Current_Borrow_Count,Address_Coordinates
 M0001,Daniel,Q,Anderson,"101 Maple Ave, Dayton, OH",420-795-7871,daniel.anderson@gmail.com,5/15/2024,Inactive,769,10,"40.099252, -82.916612"
 M0002,Olivia,T,Johnson,"456 Elm St, Cleveland, OH",698-701-6493,olivia.johnson@gmail.com,4/1/2021,Inactive,629,3,"39.974412, -83.065904"
 M0003,Daniel,Z,Smith,"789 Oak St, Cincinnati, OH",914-324-1741,daniel.smith@gmail.com,11/18/2024,Active,606,1,"40.027, -82.978732"

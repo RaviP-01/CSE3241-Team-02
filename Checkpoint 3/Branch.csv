@@ -1,3 +1,4 @@
+Branch_ID,Name,Address,Contact,Manager_name,Book_Capacity,Drone_Capacity,Hours,Service_Radius
 B001,New York Public Library,"476 5th Ave, New York, NY 10018",917-275-6975,Tony Jefferson,10000,50,8 AM - 9 PM,15
 B002,Los Angeles Public Library,"630 W 5th St, Los Angeles, CA 90071",213-228-7000,Laura Kim,9500,45,9 AM - 8 PM,20
 B003,Chicago Public Library,"400 S State St, Chicago, IL 60605",312-747-4300,Carlos Ramirez,8700,35,8 AM - 7 PM,18

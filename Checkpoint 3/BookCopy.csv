@@ -1,3 +1,4 @@
+Book_ID,ISBN,Weight,Dimensions,Book_Status,Last_Circulation_Date,Branch_ID
 BC001,4569798775,1.36,8x5x2,Lost,1/1/2023,B003
 BC002,6415118572,0.48,9x6x2,Checked Out,1/2/2023,B003
 BC003,8855617232,1.29,9x5x0,Reserved,1/3/2023,B003

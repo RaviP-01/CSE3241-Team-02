@@ -1,3 +1,4 @@
+Drone_ID,Model,Serial_Number,Manufacturer,Purchase_Year,Drone_Status,Max_Payload,Max_Range,Speed,Volume,Branch_ID,Warranty_Exp,FlightHours,Last_Maintenance
 D001,XS0001,DS0001,SkyTech,2024,Operational,2.5,15,35,131,B004,12/31/2026,422.6,3/2/2025
 D002,XS0002,DS0002,SkyTech,2022,Under Maintenance,2.5,15,35,286.2,B002,12/31/2026,411.5,10/18/2024
 D003,XS0003,DS0003,SkyTech,2020,Operational,2.5,15,35,171.9,B001,12/31/2026,383.1,11/7/2024

@@ -1,3 +1,4 @@
+Maintenance_ID,Drone_ID,Maintenance_Date,Issue_Reported,Resolution_Note,Technician_Name,Flight_Hour_since_Last
 M001,D001,1/1/2024,Sensor calibration,Cooling system checked,Jessica Gomez,17.2
 M002,D002,1/16/2024,GPS signal lost,Firmware updated,Sophia Turner,19.8
 M003,D003,1/31/2024,Propeller damage,Camera reset,Ava Brown,24.7
