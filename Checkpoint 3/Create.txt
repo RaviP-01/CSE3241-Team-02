@@ -48,9 +48,7 @@ CREATE TABLE BookCopy (
     Dimensions TEXT,
     Book_Status TEXT,
     Last_Circulation_Date TEXT,
-    Branch_ID TEXT NOT NULL,
-    FOREIGN KEY (ISBN) REFERENCES BookMeta(ISBN),
-    FOREIGN KEY (Branch_ID) REFERENCES Branch(Branch_ID)
+    Branch_ID TEXT NOT NULL
 );
 
 
@@ -72,9 +70,7 @@ CREATE TABLE DroneInfo (
     Branch_ID TEXT NOT NULL,
     Volume REAL,
     Flight_Hours REAL,
-    Last_Maintenance TEXT,
-    FOREIGN KEY (Serial_Number) REFERENCES DroneSerial(Serial_Number),
-    FOREIGN KEY (Branch_ID) REFERENCES Branch(Branch_ID)
+    Last_Maintenance TEXT
 );
 
 
@@ -88,10 +84,7 @@ CREATE TABLE Loan_Order (
     Return_Date TEXT,
     Return_Method TEXT,
     Overdue_Day INTEGER,
-    Late_Fee REAL,
-    FOREIGN KEY (Member_ID) REFERENCES Member(Member_ID),
-    FOREIGN KEY (Book_ID) REFERENCES BookCopy(Book_ID),
-    FOREIGN KEY (Drone_ID) REFERENCES DroneInfo(Drone_ID)
+    Late_Fee REAL
 );
 
 CREATE TABLE Delivery (
@@ -103,9 +96,7 @@ CREATE TABLE Delivery (
     Est_Delivery TEXT,
     Actual_Delivery TEXT,
     Distance_Miles REAL,
-    Route_Log TEXT,
-    FOREIGN KEY (Order_ID) REFERENCES Loan_Order(Order_ID),
-    FOREIGN KEY (Operator_ID) REFERENCES Employee(Employee_ID)
+    Route_Log TEXT
 );
 
 
@@ -118,10 +109,7 @@ CREATE TABLE Feedback (
     Service_Rating TEXT,
     Complaint TEXT,
     Book_ID TEXT NOT NULL,
-    Order_ID TEXT NOT NULL,
-    FOREIGN KEY (Member_ID) REFERENCES Member(Member_ID),
-    FOREIGN KEY (Book_ID) REFERENCES BookCopy(Book_ID),
-    FOREIGN KEY (Order_ID) REFERENCES Loan_Order(Order_ID)
+    Order_ID TEXT NOT NULL
 );
 
 
@@ -132,8 +120,7 @@ CREATE TABLE Maintenance_Record (
     Issue_Reported TEXT,
     Resolution_Note TEXT,
     Technician_Name TEXT,
-    Flight_Hour_since_Last REAL,
-    FOREIGN KEY (Drone_ID) REFERENCES DroneInfo(Drone_ID)
+    Flight_Hour_since_Last REAL
 );
 
 CREATE TABLE Employee (
@@ -142,7 +129,6 @@ CREATE TABLE Employee (
     Role TEXT NOT NULL,
     Shift TEXT,
     Branch_ID TEXT NOT NULL,
-    Contact_Number TEXT,
-    FOREIGN KEY (Branch_ID) REFERENCES Branch(Branch_ID)
+    Contact_Number TEXT
 );
 
