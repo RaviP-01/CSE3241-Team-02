@@ -1,0 +1,1 @@
+These files are required to run and test BookMenu.java. They include the core Java classes (Book.java, DBUtil.java), the SQLite database (Library_System_Checkpoint03.db), and the module-info.java file needed for Java module compatibility.
