@@ -6,7 +6,7 @@ import java.sql.SQLException;
 
 public class DBUtil {
 
-	private static final String DB_URL = "jdbc:sqlite:Library_System_Checkpoint03.db";
+	private static final String DB_URL = "jdbc:sqlite:Library_System.db";
 
     public static Connection connect() {
         Connection conn = null;
